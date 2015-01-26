@@ -1,5 +1,9 @@
 = Latest news on the Virtual Treeview Control =
 
+== 26 Jan 2015: Move to GitHub ==
+
+After receiving mainly positive feedback on Vicent's proposal to move to GitHub, the migration took place today. 
+
 == 20 Jan 2015: Switch to GitHub? ==
 
 In the past months several developers and users suggested to move this project to Git or GitHub. The most recent developer was Vincent Parrett, some may know him because of his work on DUnitX. Vincent did an import of the Google code repository at GitHub: [https://github.com/Virtual-TreeView/Virtual-TreeView]
