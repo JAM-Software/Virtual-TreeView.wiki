@@ -1,8 +1,8 @@
 = Latest news on the Virtual Treeview Control =
 
-== 25 Mar 2015: Move to GitHub ==
+== 25 Mar 2015: V6.0 beta ready for testing ==
 
-V6.0 beta is ready for testing: [https://github.com/Virtual-TreeView/Virtual-TreeView/archive/master.zip Download] [https://raw.githubusercontent.com/Virtual-TreeView/Virtual-TreeView/master/CHANGES.txt Changes]
+V6.0 beta is ready for testing: [https://github.com/Virtual-TreeView/Virtual-TreeView/archive/master.zip Download], [https://raw.githubusercontent.com/Virtual-TreeView/Virtual-TreeView/master/CHANGES.txt Changes]
 
 == 26 Jan 2015: Move to GitHub ==
 
