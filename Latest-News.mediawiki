@@ -1,5 +1,9 @@
 = Latest news on the Virtual Treeview Control =
 
+== 25 Mar 2015: Move to GitHub ==
+
+V6.0 beta is ready for testing: [Download](https://github.com/Virtual-TreeView/Virtual-TreeView/archive/master.zip) [Changes](https://raw.githubusercontent.com/Virtual-TreeView/Virtual-TreeView/master/CHANGES.txt)
+
 == 26 Jan 2015: Move to GitHub ==
 
 After receiving mainly positive feedback on Vicent's proposal to move to GitHub, the migration took place today. 
@@ -129,7 +133,7 @@ From today Google Code no longer offers to add new downloads. [http://google-ope
 
 
 
-==04 Jan 2014: Release of V5.4.0==
+==04 Jan 2014: Release of V5.3.0==
 * Fix for issue #159 (Cursor missing in edit with non-standard DPI): Ensuring a minimum size of the edit control
 * Fixed issue #403: Declare TVTGetNodeProc as reference to procedure (for D2009+) 
 * Fixed issue #402: TVTEdit.CNCommand discard all notification except EN_UPDATE due to missing inherited
