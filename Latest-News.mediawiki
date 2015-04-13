@@ -1,7 +1,7 @@
 = Latest news on the Virtual Treeview Control =
 
 == 13 Apr 2015: Release of V6.0 ==
-List of changes: (''[https://www.jam-software.de/customers/downloadTrial.php?article_no=407&language=EN Download]'')
+List of changes: ('''[https://www.jam-software.de/customers/downloadTrial.php?article_no=407&language=EN Download]''')
 * Issue #509: Added new option hoAutoColumnPopupMenu to TVTHeaderOption. 
 * Issue #457: Virtual TreeView no longer react on standard actions for TEdit controls
   We added standard actions for copy, cut, paste, delete, select all, check, uncheck in the new unit "VirtualTrees.Actions".  
