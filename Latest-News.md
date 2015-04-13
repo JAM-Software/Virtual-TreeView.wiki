@@ -1,11 +1,13 @@
-= Latest news on the Virtual Treeview Control =
+# Latest news on the Virtual Treeview Control
 
-== 13 Apr 2015: Release of V6.0 ==
-List of changes: ('''[https://www.jam-software.de/customers/downloadTrial.php?article_no=407&language=EN Download]''')
-* Issue #509: Added new option hoAutoColumnPopupMenu to TVTHeaderOption. 
-* Issue #457: Virtual TreeView no longer react on standard actions for TEdit controls. We added standard actions for copy, cut, paste, delete, select all, check, uncheck in the new unit "VirtualTrees.Actions".  
-* Issue #484: ContentToHTML() no longer pre-encodes the HTML in UTF-8 but returns a Unicodestring
-* Issue #507: Added to TBaseVirtualTree:
+## 13 Apr 2015: Release of V6.0 ##
+List of changes: (**[Download](https://www.jam-software.de/customers/downloadTrial.php?article_no=407&language=EN)**)
+  *  Issue #509: Added new option hoAutoColumnPopupMenu to TVTHeaderOption. 
+  *  Issue #457: Virtual TreeView no longer react on standard actions for TEdit controls. We added standard actions for copy, cut, paste, delete, select all, check, uncheck in the new unit "VirtualTrees.Actions".  
+  *  Issue #484: ContentToHTML() no longer pre-encodes the HTML in UTF-8 but returns a Unicodestring
+  *  Issue #507: Added to TBaseVirtualTree:
+
+  ```
     function GetNodeData<T>(pNode: PVirtualNode): T;
     function GetNodeDataAt<T:class>(pXCoord: Integer; pYCoord: Integer): T;
     function GetFirstSelectedNodeData<T>(): T; overload;
@@ -13,49 +15,51 @@ List of changes: ('''[https://www.jam-software.de/customers/downloadTrial.php?ar
     procedure SetNodeData(pNode: PVirtualNode; pUserData: Pointer); 
     procedure SetNodeData(pNode: PVirtualNode; const pUserData: IInterface); 
     procedure SetNodeData<T:class>(pNode: PVirtualNode; pUserData: T);
- Similar functions have also been added to the TVirtualNode record.
-* The grid demo of the "Advanced" project now uses a class instead of a record and the new generic functions from issue #502.
-* Issue #519: Changed plus/minus buttons so that hot tracking of the buttons is always on, independent of toHotTrack.
-* Issue #514: The splitter area in the column header should be configurable
-* Issue #515: The value for Indent should get scaled too if the toAutoScale flag is set
-* Issue #511: From the unit VirtualTres new units have been extracted to reduce its size.
-* Issue #483 for TVTOperationKind.okExport: All exports can now be cancelled using CancelOperation()
-* Issue #362: InternalConnectNode: AdjustTotalHeight not called if Node not FullyVisible
-* Issue #506: Autosort is being triggered at design-time.
-* Issue #486: AutoScroll is performed although toAutoScroll is not set.
-* DoMeasureItem() now ensures that the node was initialized.
-* Issue #493: Editing with DblClick should always open editor immediately.
-* TVirtualTreeColumns.UpdatePositions() now exits immediately if the control is destroying, this prevents AVs.
-* Added support for C++ Builder XE7.  
-* A larger patch from Diemtar Rösler was applied which addresses various issue regarding VCL styles (especially #478 and #491).
-* Supporting only Delphi / C++ Builder XE3 and higher
-* Improved support for C++ Builder  
+  ```
+  
+  Similar functions have also been added to the TVirtualNode record.
+  *  The grid demo of the "Advanced" project now uses a class instead of a record and the new generic functions from issue #502.
+  *  Issue #519: Changed plus/minus buttons so that hot tracking of the buttons is always on, independent of toHotTrack.
+  *  Issue #514: The splitter area in the column header should be configurable
+  *  Issue #515: The value for Indent should get scaled too if the toAutoScale flag is set
+  *  Issue #511: From the unit VirtualTres new units have been extracted to reduce its size.
+  *  Issue #483 for TVTOperationKind.okExport: All exports can now be cancelled using CancelOperation()
+  *  Issue #362: InternalConnectNode: AdjustTotalHeight not called if Node not FullyVisible
+  *  Issue #506: Autosort is being triggered at design-time.
+  *  Issue #486: AutoScroll is performed although toAutoScroll is not set.
+  *  DoMeasureItem() now ensures that the node was initialized.
+  *  Issue #493: Editing with DblClick should always open editor immediately.
+  *  TVirtualTreeColumns.UpdatePositions() now exits immediately if the control is destroying, this prevents AVs.
+  *  Added support for C++ Builder XE7.  
+  *  A larger patch from Diemtar Rösler was applied which addresses various issue regarding VCL styles (especially #478 and #491).
+  *  Supporting only Delphi / C++ Builder XE3 and higher
+  *  Improved support for C++ Builder  
 
 
-== 25 Mar 2015: V6.0 beta ready for testing ==
+## 25 Mar 2015: V6.0 beta ready for testing ##
 
-V6.0 beta is ready for testing: [https://github.com/Virtual-TreeView/Virtual-TreeView/archive/master.zip Download], [https://raw.githubusercontent.com/Virtual-TreeView/Virtual-TreeView/master/CHANGES.txt Changes]
+V6.0 beta is ready for testing.
 
 
-== 26 Jan 2015: Move to GitHub ==
+## 26 Jan 2015: Move to GitHub ##
 
 After receiving mainly positive feedback on Vicent's proposal to move to GitHub, the migration took place today. 
 
-== 20 Jan 2015: Switch to GitHub? ==
+## 20 Jan 2015: Switch to GitHub? ##
 
-In the past months several developers and users suggested to move this project to Git or GitHub. The most recent developer was Vincent Parrett, some may know him because of his work on DUnitX. Vincent did an import of the Google code repository at GitHub: [https://github.com/Virtual-TreeView/Virtual-TreeView]
+In the past months several developers and users suggested to move this project to Git or GitHub. The most recent developer was Vincent Parrett, some may know him because of his work on DUnitX. Vincent did an import of the Google code repository at GitHub.
 
-Please read [https://groups.google.com/forum/#topic/virtual-treeview/y02tclb5vMw Vincent's post on the advantages of GitHub] in our discussion group.
+Please read [Vincent's post on the advantages of GitHub](https://groups.google.com/forum/#topic/virtual-treeview/y02tclb5vMw) in our discussion group.
 
 In case you think switching to GitHub is not a good idea, please feel free to contact me. Otherwise we may officiall move this project next week.
 
-== 08 Jan 2015: Release of V5.5.3 ==
+## 08 Jan 2015: Release of V5.5.3 ##
 List of changes:
 * Fixed issue #495: Incorrect text vertical align when changing font in OnPaintText
 * Fixed Issue #496: Access violation at VT destroy
 * Fixed issue #498: Node totalheight not initialized properly when adding new node and using toVariableNodeHeight
 
-== 10 Nov 2014: Release of V5.5.2 ==
+## 10 Nov 2014: Release of V5.5.2 ##
 List of changes: 
 * Various improvements regarding code style
 * Implemented #471: Added emVisibleDueToExpansion and emSelected to TVTExportMode  
@@ -63,20 +67,20 @@ List of changes:
 * Fixed issue #462: Undo r636, make VirtualTreesD require VirtualTreesR again
 * Fixed issue #489 XE2 compiler switch error
 
-== 05 Nov 2014: Two Branches for older and newer Delphi versions ==
+## 05 Nov 2014: Two Branches for older and newer Delphi versions ##
 
-Some of you may have read [http://blog.kassebaum.eu/?p=379 this blog post] on Roman's page. I do agree with many parts of the blog post. Supporting old Delphi versions that I do not have installed is time consuming. And not being able to use new language features that I use throughout my own projects was a pity. This is why I discussed with some of the remaining Virtual Treeview developers earlier this year to limit the support to newer Delphi versions (e.g. Delphi 2010 and higher) and make a branch for the older version within the SVN repository. Then this new development came up.
+Some of you may have read [this blog post](http://blog.kassebaum.eu/?p=379) on Roman's page. I do agree with many parts of the blog post. Supporting old Delphi versions that I do not have installed is time consuming. And not being able to use new language features that I use throughout my own projects was a pity. This is why I discussed with some of the remaining Virtual Treeview developers earlier this year to limit the support to newer Delphi versions (e.g. Delphi 2010 and higher) and make a branch for the older version within the SVN repository. Then this new development came up.
 
 While I highly appreciate Roman's work for good but mostly abandoned Delphi components, I don't see a large benefit in doing a new fork of Virtual TreeView at a different site. In my opinion we should join our forces instead of splitting them up (with the consequence of diverging forks and the need of complex merges).
 
 This is why Roman, Marco and I agreed to keep the development of Virtual Treeview centrally in this place but to support only XE3 and higher in the trunk. The trunk will be the base for V6 which I expect in 2015. Why XE3 some may ask? It allows us to remove all $ifdef statements and allows us the use record helpers for value types, which I personally like very much.
 
-We have created a new branch at [https://virtual-treeview.googlecode.com/svn/branches/V5_stable] which can be considered as stable and which will continue to support Delphi 7 to Delphi XE7. I would appreciate if a current user of a Delphi version < XE3 would volunteer to maintain this branch.
+We have created a new branch at (https://virtual-treeview.googlecode.com/svn/branches/V5_stable) which can be considered as stable and which will continue to support Delphi 7 to Delphi XE7. I would appreciate if a current user of a Delphi version < XE3 would volunteer to maintain this branch.
 
-''Joachim''
+*Joachim*
 
 
-== 13 Oct 2014: Release of V5.5.1 ==
+## 13 Oct 2014: Release of V5.5.1 ##
 List of changes:
 * Fixed issue #479: The style hooks for the VCL styles are now registered for TVirtualStringTree and TVirtualDrawTree instead of TBaseVirtualTree, which makes it easier to use own style hooks in derived classes.  
 * Partial fix for issue #478: The standard VCL property StyleElemets (public in TControl in RAD Studio XE3 and higher) is now supported and published for TVirtualStringTree and TVirtualDrawTree (XE3 and higher). This means you can define if the font and the backgrounbd color is taken from the VCL style or the control's properties. Leaving out seBorder is not yet working well, more work will be necessary.
@@ -97,7 +101,7 @@ List of changes:
 * Fixed #476: Simplify TVTDragImage.WillMove()
 * Fixed issue #485: unit VirtualTrees does not compile with `{$TYPEDADDRESS ON}`
 
-== 11 Sep 2014: Release of V5.5 ==
+## 11 Sep 2014: Release of V5.5 ##
 * Added packages for RAD Studio XE7 / Delphi XE7
 * Fixed issue #464: Vertical grid lines not computed correctly for spanned cells with header auto resize
 * Fixed issue #442: Scrollbars are not updated for active VCL Style under XE2
@@ -122,7 +126,7 @@ List of changes:
 * Added C++ Builder link demand to VirtualTreesR.Lib as {$HPPEMIT}
 * Improved installation instructions, especially for C++ Builder
   
-== 26 May 2014: Release of V5.4.1 ==
+## 26 May 2014: Release of V5.4.1 ##
 * Added packages for C++ Builder XE6
 * If toAutoChangeScale is set in AutoOptions, the Virtual TreeView control now increases the DefaultNodeHeight if the font size is too large to fit.
 * If toAutoChangeScale is set in AutoOptions, the columns widths are now adjusted too.
@@ -133,12 +137,12 @@ List of changes:
 * A few minor changes  
 
 
-== 24 Apr 2014: JAM Software takes Virtual Treeview under its wing ==
-*JAM Software* takes Virtual Treeview under its wing, but not much will change besides the homepage and download location. Please read this [http://www.jam-software.com/company/press/EN/April%2022%202014%20-%20Virtual%20Treeview%20-%20JAM%20Software%20takes%20Virtual%20Treeview.pdf press release] for further details.
+## 24 Apr 2014: JAM Software takes Virtual Treeview under its wing ##
+*JAM Software* takes Virtual Treeview under its wing, but not much will change besides the homepage and download location. Please read this [press release](http://www.jam-software.com/company/press/EN/April%2022%202014%20-%20Virtual%20Treeview%20-%20JAM%20Software%20takes%20Virtual%20Treeview.pdf) for further details.
 
 
 
-== 23 Apr 2014: Release of V5.4.0 ==
+## 23 Apr 2014: Release of V5.4.0 ##
 List of changes:
 * Added support for XE6.
 * Added new option toRestoreSelection to TVTSelectionOptions: Set to true if upon refill the previously selected nodes should be selected again. The nodes will be identified by its caption only.
@@ -161,12 +165,11 @@ List of changes:
 
 
 
-==15 Jan 2014: No new downloads on Google Code ==
-From today Google Code no longer offers to add new downloads. [http://google-opensource.blogspot.de/2013/05/a-change-to-google-code-download-service.html Official reason is misuse]. So we need to seek a new download location.
+##15 Jan 2014: No new downloads on Google Code ##
+From today Google Code no longer offers to add new downloads. So we need to seek a new download location.
 
 
-
-==04 Jan 2014: Release of V5.3.0==
+##04 Jan 2014: Release of V5.3.0##
 * Fix for issue #159 (Cursor missing in edit with non-standard DPI): Ensuring a minimum size of the edit control
 * Fixed issue #403: Declare TVTGetNodeProc as reference to procedure (for D2009+) 
 * Fixed issue #402: TVTEdit.CNCommand discard all notification except EN_UPDATE due to missing inherited
