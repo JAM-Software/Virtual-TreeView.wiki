@@ -1,4 +1,7 @@
 = Latest news on the Virtual Treeview Control =
+
+== 13 Apr 2015: Release of V6.0 ==
+List of changes: (*[https://www.jam-software.de/customers/downloadTrial.php?article_no=407&language=EN Download]*)
   * Issue #509: Added new option hoAutoColumnPopupMenu to TVTHeaderOption. 
   * Issue #457: Virtual TreeView no longer react on standard actions for TEdit controls
     We added standard actions for copy, cut, paste, delete, select all, check, uncheck in the new unit "VirtualTrees.Actions".  
@@ -29,15 +32,11 @@
   * Supporting only Delphi / C++ Builder XE3 and higher
   * Improved support for C++ Builder  
 
-== 13 Apr 2015: Release of V6.0 ==
-List of changes: (*[https://www.jam-software.de/customers/downloadTrial.php?article_no=407&language=EN Download]*)
-* Fixed issue #495: Incorrect text vertical align when changing font in OnPaintText
-* Fixed Issue #496: Access violation at VT destroy
-* Fixed issue #498: Node totalheight not initialized properly when adding new node and using toVariableNodeHeight
 
 == 25 Mar 2015: V6.0 beta ready for testing ==
 
 V6.0 beta is ready for testing: [https://github.com/Virtual-TreeView/Virtual-TreeView/archive/master.zip Download], [https://raw.githubusercontent.com/Virtual-TreeView/Virtual-TreeView/master/CHANGES.txt Changes]
+
 
 == 26 Jan 2015: Move to GitHub ==
 
