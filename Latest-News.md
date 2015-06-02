@@ -1,7 +1,27 @@
 # Latest news on the Virtual Treeview Control
 
-## 13 Apr 2015: Release of V6.0 ##
+## 02 Jun 2015: Release of V6.1 ##
 List of changes: (**[Download](https://www.jam-software.de/customers/downloadTrial.php?article_no=407&language=EN)**)
+ * Implemented Issue #530: Removed all AnsiString code from export routines. Breaking changes:
+   - TCustomVirtualStringTree.ContentToText() is now based on (Unicode)string and no longer on AnsiString.
+   - TCustomVirtualStringTree.ContentToUnicode() is now deprecated, use ContentToText() instead.
+ * Implemented issue #536: Add export event that is triggered for each cell
+   - Added new event OnGetCellText which has new TVSTGetCellTextEventArgs record as parameter.
+     This event could supersede the OnGetText event in a future version.
+   - All export formats now also export static text, in case the toShowStaticText flag is set  
+ * Fixed issue #545: VCL Themes: Background of scrollbars is erased with wrong color
+ * Fixed issue #487: When OnAddToSelection is called, GetFirstSelected returns nil
+ * Fixed issue #542: AllocateInternalDataArea() was broken for derived classes
+   This was a result of issue #507. Now the user node data comes before the internal data.
+   Therefore it is important to use the function InternalData() to access the internal data of a node.  
+ * Fixed issue #541: Duplicate call of EndEdit()
+ * Fixed issue #123: Triangle button is not shown for hot node
+ * Fixed issue #347: With VCL-Themes: No expand-pluses seen under Windows classic theme
+ * Fixed copy&paste error is source code related to issue #519
+
+
+## 13 Apr 2015: Release of V6.0 ##
+List of changes:
   *  Issue #509: Added new option hoAutoColumnPopupMenu to TVTHeaderOption. 
   *  Issue #457: Virtual TreeView no longer react on standard actions for TEdit controls. We added standard actions for copy, cut, paste, delete, select all, check, uncheck in the new unit "VirtualTrees.Actions".  
   *  Issue #484: ContentToHTML() no longer pre-encodes the HTML in UTF-8 but returns a Unicodestring
