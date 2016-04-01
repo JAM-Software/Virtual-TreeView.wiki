@@ -5,4 +5,4 @@ If you want to submit a changes, you may create a **pull request**. In case you 
 * Checkout: https://github.com/Virtual-TreeView/Virtual-TreeView/trunk
 * Make your changes in the newly checked out project directory.
 * In Windows Explorer, right click in the background, select "TortoiseSVN > Create patch".
-* Attahch the created patch file to an opened [issue](https://github.com/Virtual-TreeView/Virtual-TreeView/issues).
+* Attach the created patch file to an opened [issue](https://github.com/Virtual-TreeView/Virtual-TreeView/issues).
