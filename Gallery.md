@@ -1,4 +1,3 @@
-# Gallery
 ## Application Samples using Virtual TreeView
 
 ### Treesize Free
