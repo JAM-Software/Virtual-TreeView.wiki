@@ -1,2 +1,6 @@
+These breaking changes are a result of pull request #1041:
+
 * Simple types, enums and constants have been extracted to the unit `VirtualTrees.Types`. In case you get a compiler error `undeclared identifier`, it is usually sufficient to **add the unit `VirtualTrees.Types` to the uses** clause.
-* The property `TVTHeader.Treeview` is no longer strongly typed, you need to cast it e.g. to `TVirtualStringTree`.
+* The property `TVTHeader.Treeview` is no longer strongly typed, you need to cast it e.g. like `TVirtualStringTree(Header.TreeView)`.
+* The property `TVirtualTreeColumns.Header` is no longer strongly typed, you need to cast it e.g. like `TVTHeader(Column.Header)`.
+* The control `TVirtualDrawTree` has been extracted to its own unit `VirtualTrees.DrawTree`. In case you get a compiler error `undeclared identifier TVirtualDrawTree` add the unit `VirtualTrees.DrawTree` to the uses clause in the interface section.
