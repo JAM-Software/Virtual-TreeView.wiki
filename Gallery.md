@@ -2,7 +2,7 @@
 
 ### Treesize Free
 ![TreeSize Free Screenhot](https://www.jam-software.com/sites/default/files/treesize_free/online_manual/EN/TreeSizeFree-Columns-View.png)
-![TreeSize Free Homepage](https://www.jam-software.com/treesize_free/)
+[TreeSize Free Homepage](https://www.jam-software.com/treesize_free/)
 
 ### PhraseExpress
 ![PhraseExpress Screenshot](https://www.phraseexpress.com/site/assets/files/4603/pex14_main_edit_3col.png)
