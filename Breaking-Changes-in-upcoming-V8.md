@@ -5,3 +5,7 @@ These breaking changes are a result of pull request [#1041](https://github.com/J
 * The control `TVirtualDrawTree` has been extracted to its own unit `VirtualTrees.DrawTree`. In case you get a compiler error `undeclared identifier TVirtualDrawTree` add the unit `VirtualTrees.DrawTree` to the uses clause in the interface section.
 * `TVTHeaderAddPopupItemEvent` sender parameter changed to `TObject` (due to circular references).
 * `TVTHeaderPopup`: `TColumnChangeEvent` `Sender` parameter changed to `TObject`.
+
+There are a few other breaking chnages:
+
+* The property `DropTargetHelperSupported ` and its getter have been removed from the `IVTDragManager` interface, see issue #1138.
