@@ -8,4 +8,5 @@ These breaking changes are a result of pull request [#1041](https://github.com/J
 
 There are a few other breaking chnages:
 
-* The property `DropTargetHelperSupported ` and its getter have been removed from the `IVTDragManager` interface, see issue #1138.
+* The property `DropTargetHelperSupported` and its getter have been removed from the `IVTDragManager` interface, see issue #1138.
+* The flag `TVTAutoOption.toAutoChangeScale` no longer controls if dpi-scaling takes places, this now happens automatically like in all other VCL controls. If this flag is set, the default node height and the header height are now automatically scaled according to the used font.
