@@ -6,7 +6,7 @@ These breaking changes are a result of pull request [#1041](https://github.com/J
 * `TVTHeaderAddPopupItemEvent` sender parameter changed to `TObject` (due to circular references).
 * `TVTHeaderPopup`: `TColumnChangeEvent` `Sender` parameter changed to `TObject`.
 
-There are a few other breaking chnages:
+There are a few other breaking changes:
 
 * The property `DropTargetHelperSupported` and its getter have been removed from the `IVTDragManager` interface, see issue [#1138](https://github.com/JAM-Software/Virtual-TreeView/issues/1138).
 * The flag `TVTAutoOption.toAutoChangeScale` no longer controls if dpi-scaling takes places, this now happens automatically like in all other VCL controls. If this flag is set, the default node height and the header height are now automatically scaled according to the used font. See issue [#1206](https://github.com/JAM-Software/Virtual-TreeView/issues/1206).
