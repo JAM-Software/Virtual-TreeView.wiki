@@ -5,10 +5,10 @@ These breaking changes are a result of pull request [#1041](https://github.com/J
 * The control `TVirtualDrawTree` has been extracted to its own unit `VirtualTrees.DrawTree`. In case you get a compiler error `undeclared identifier TVirtualDrawTree` add the unit `VirtualTrees.DrawTree` to the uses clause in the interface section.
 * `TVTHeaderAddPopupItemEvent` sender parameter changed to `TObject` (due to circular references).
 * `TVTHeaderPopup`: `TColumnChangeEvent` `Sender` parameter changed to `TObject`.
-* `tsUpdating` has been removed from, Use function `IsUpdating()` instead. See issue [#1015](https://github.com/JAM-Software/Virtual-TreeView/issues/1015).
 
 There are a few other breaking changes:
 
+* `tsUpdating` has been removed from, Use function `IsUpdating()` instead. See issue [#1015](https://github.com/JAM-Software/Virtual-TreeView/issues/1015).
 * The property `DropTargetHelperSupported` and its getter have been removed from the `IVTDragManager` interface, see issue [#1138](https://github.com/JAM-Software/Virtual-TreeView/issues/1138).
 * The flag `TVTAutoOption.toAutoChangeScale` no longer controls if dpi-scaling takes places, this now happens automatically like in all other VCL controls. If this flag is set, the default node height and the header height are now automatically scaled according to the used font. See issue [#1206](https://github.com/JAM-Software/Virtual-TreeView/issues/1206).
 * The property `LineStyle` now applies to the tree lines only and is accordingly documented. This fixes issues with VCL theming when drawing grid lines. See issue [#1202](https://github.com/JAM-Software/Virtual-TreeView/issues/1202).
