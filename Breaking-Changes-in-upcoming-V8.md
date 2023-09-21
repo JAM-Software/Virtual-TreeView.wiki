@@ -11,4 +11,4 @@ There are a few other breaking changes:
 * The property `DropTargetHelperSupported` and its getter have been removed from the `IVTDragManager` interface, see issue [#1138](https://github.com/JAM-Software/Virtual-TreeView/issues/1138).
 * The flag `TVTAutoOption.toAutoChangeScale` no longer controls if dpi-scaling takes places, this now happens automatically like in all other VCL controls. If this flag is set, the default node height and the header height are now automatically scaled according to the used font. See issue [#1206](https://github.com/JAM-Software/Virtual-TreeView/issues/1206).
 * The property `LineStyle` now applies to the tree lines only and is accordingly documented. This fixes issues with VCL theming when drawing grid lines. See issue [#1202](https://github.com/JAM-Software/Virtual-TreeView/issues/1202).
-* The official support for RAD Studio XE3 - XE8 has been dropped [#1169](https://github.com/JAM-Software/Virtual-TreeView/issues/1169).
+* The official support for RAD Studio XE3 - XE8 has been dropped [#1169](https://github.com/JAM-Software/Virtual-TreeView/issues/1169). User sof these versions of RAD Studio should stay with V7.x.
