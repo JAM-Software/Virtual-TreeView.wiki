@@ -5,6 +5,7 @@ These breaking changes are a result of pull request [#1041](https://github.com/J
 * The control `TVirtualDrawTree` has been extracted to its own unit `VirtualTrees.DrawTree`. In case you get a compiler error `undeclared identifier TVirtualDrawTree` add the unit `VirtualTrees.DrawTree` to the uses clause in the interface section.
 * `TVTHeaderAddPopupItemEvent` sender parameter changed to `TObject` (due to circular references).
 * `TVTHeaderPopup`: `TColumnChangeEvent` `Sender` parameter changed to `TObject`.
+* `tsUpdating` has been removed from, Use function `IsUpdating()` instead. See issue [#1015](https://github.com/JAM-Software/Virtual-TreeView/issues/1015).
 
 There are a few other breaking changes:
 
