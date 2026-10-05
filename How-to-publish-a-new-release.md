@@ -8,4 +8,11 @@ This guide collects the steps that should be done taken when publishing a new re
 6. [Draft a new release](https://github.com/JAM-Software/Virtual-TreeView/releases/new)
 7. Use V8.X.Y fpr the release name as well as for the new tag.
 8. Click "Generate release notes", then "Publish release".
-9. Publish the new release on DPM.
+
+# Publish the new release on DPM
+1. If not yet done, [download](https://delphi.dev/downloads) and install the DPM client.
+2. Run the "DSpec Creator" tool from the Start menu.
+3. Open the file `Jam.VirtaulTreeView.dspec`
+4. Change the version number to the above one.
+5. On the "Pack" tab, click the "Pack" button.
+6. On the "Upload" tab, click the "Upload" button.
