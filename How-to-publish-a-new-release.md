@@ -1,5 +1,7 @@
 This guide collects the steps that should be done taken when publishing a new release. It targets developers at JAM Software.
 
+## Publish the new release on GitHub
+
 1. Create a new branch of our mono-repo
 2. Use the current state of the master branch there
 3. run all unit and UI level tests of the 3 major products
@@ -9,7 +11,7 @@ This guide collects the steps that should be done taken when publishing a new re
 7. Use V8.X.Y for the release name as well as for the new tag.
 8. Click "Generate release notes", then "Publish release".
 
-# Publish the new release on DPM
+## Publish the new release on DPM
 1. If not yet done, [download](https://delphi.dev/downloads) and install the DPM client.
 2. Run the **DSpec Creator** tool from the Start menu.
 3. Open the file `Jam.VirtaulTreeView.dspec`
