@@ -18,3 +18,4 @@ This guide collects the steps that should be done taken when publishing a new re
 4. Change the version number to the above one.
 5. On the "Pack" tab, click the **Pack** button.
 6. On the "Upload" tab, click the **Upload** button. The API key can be found in our password safe.
+7. Save the changed DSPEC file and commit it to the repo.
