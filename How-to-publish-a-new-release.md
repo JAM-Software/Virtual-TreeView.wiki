@@ -14,7 +14,7 @@ This guide collects the steps that should be done taken when publishing a new re
 ## Publish the new release on DPM
 1. If not yet done, [download](https://delphi.dev/downloads) and install the DPM client.
 2. Run the **DSpec Creator** tool from the Start menu.
-3. Open the file `Jam.VirtaulTreeView.dspec`
+3. Open the file `Jam.VirtualTreeView.dspec`
 4. Change the **version number** to the above one.
 5. On the "Pack" tab, click the **Pack** button.
 6. On the "Upload" tab, click the **Upload** button. The API key can be found in our password safe.
